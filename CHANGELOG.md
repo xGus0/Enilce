@@ -10,3 +10,7 @@ Registro padronizado (*Conventional Commits*) das entregas públicas do aplicati
 - `feat(player)`: integra reprodutor contínuo entre MiniPlayer e tela cheia com física suave
 - `feat(lyrics)`: adiciona acompanhamento palavra por palavra sincronizado em tela dedicada
 - `feat(theme)`: aplica paleta dinâmica extraída da capa do capítulo em reprodução
+
+## [0.3.0-alpha] — Identidade Projeto Enilce e acessibilidade
+- `feat(brand)`: adota identidade visual editorial do Projeto Enilce em variantes claro e escuro
+- `feat(theme)`: inclui paletas Papel Pólen e Tinta Expresso com contraste acessível WCAG
