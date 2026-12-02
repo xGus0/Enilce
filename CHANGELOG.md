@@ -19,3 +19,6 @@ Registro padronizado (*Conventional Commits*) das entregas públicas do aplicati
 - `fix(auth)`: preserva sessão autenticada quando o aparelho está offline ou sem conexão estável
 - `fix(ui)`: corrige quebras em escala de fonte elevada (`1.5x`) e garante alvos táteis ≥ 48dp
 - `feat(privacy)`: adiciona seção clara de uso de dados e proteção de capturas de tela
+- `feat(ui)`: adiciona animações por estágio durante a criação de audiolivros e progresso animado
+- `feat(ui)`: exibe estimativa de tempo restante e bloqueia toque acidental em edições em preparo
+- `fix(audio)`: aprimora processamento contínuo de artigos longos durante a preparação
