@@ -14,3 +14,8 @@ Registro padronizado (*Conventional Commits*) das entregas públicas do aplicati
 ## [0.3.0-alpha] — Identidade Projeto Enilce e acessibilidade
 - `feat(brand)`: adota identidade visual editorial do Projeto Enilce em variantes claro e escuro
 - `feat(theme)`: inclui paletas Papel Pólen e Tinta Expresso com contraste acessível WCAG
+
+## [0.3.0] — Estabilidade offline, privacidade e acessibilidade
+- `fix(auth)`: preserva sessão autenticada quando o aparelho está offline ou sem conexão estável
+- `fix(ui)`: corrige quebras em escala de fonte elevada (`1.5x`) e garante alvos táteis ≥ 48dp
+- `feat(privacy)`: adiciona seção clara de uso de dados e proteção de capturas de tela
