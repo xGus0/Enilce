@@ -22,3 +22,8 @@ Registro padronizado (*Conventional Commits*) das entregas públicas do aplicati
 - `feat(ui)`: adiciona animações por estágio durante a criação de audiolivros e progresso animado
 - `feat(ui)`: exibe estimativa de tempo restante e bloqueia toque acidental em edições em preparo
 - `fix(audio)`: aprimora processamento contínuo de artigos longos durante a preparação
+
+## [0.3.1-beta.2] — Atualizador integrado pelo GitHub
+- `feat(update)`: adiciona tela editorial de atualização com barra ondulada e registro de alterações
+- `feat(update)`: separa automaticamente os canais Estável (apenas finais) e Prévia Beta
+- `feat(update)`: verifica assinatura de pacote e integridade SHA-256 antes da instalação nativa
