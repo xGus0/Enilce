@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Projeto Enilce — Leitor e audiolivros editoriais offline-first para Android">
+  <rect width="1200" height="340" rx="26" fill="#FAF6F1"/>
+  <rect x="18" y="18" width="1164" height="304" rx="22" fill="#F3ECE4" stroke="#E2D5C8" stroke-width="1.5"/>
+
+  <!-- Ondas acusticas decorativas a direita -->
+  <g opacity="0.55" fill="none" stroke-linecap="round">
+    <path d="M 760 170 Q 795 112 830 170 T 900 170 T 970 170 T 1040 170 T 1110 170" stroke="#EAE0D5" stroke-width="5"/>
+    <path d="M 760 170 Q 800 132 840 170 T 920 170 T 1000 170 T 1080 170 T 1135 170" stroke="#8C3B24" stroke-width="3.2" opacity="0.68"/>
+  </g>
+
+  <!-- Container do icone oficial -->
+  <rect x="64" y="72" width="196" height="196" rx="44" fill="#FAF6F1" stroke="#E2D5C8" stroke-width="1.5"/>
+  <g transform="translate(88 96) scale(0.1445)">
+    <path fill="#8C3B24" d="M 236.50 341.50 L 665.46 768.54 C 547.57 858.95 407.53 872.00 280.24 783.24 C 139.38 682.50 122.94 468.83 236.50 341.50 Z"/>
+    <path fill="#1F1916" d="M 813.37 613.63 C 755.51 548.82 700.98 475.52 649.23 403.23 C 595.74 332.19 547.40 262.50 493.57 192.43 C 605.11 156.02 738.27 194.72 808.50 291.16 C 879.13 379.07 883.73 519.70 813.37 613.63 Z"/>
+  </g>
+
+  <!-- Tipografia editorial -->
+  <text x="300" y="138" fill="#1F1916" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" letter-spacing="-0.8">Projeto Enilce</text>
+  <text x="300" y="182" fill="#5C504A" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="20.5" font-weight="500">Seus textos, artigos e livros em voz — leitura offline-first para Android</text>
+
+  <!-- Etiquetas -->
+  <g transform="translate(300, 214)">
+    <rect x="0" y="0" width="144" height="36" rx="18" fill="#EFE5DA" stroke="#E2D5C8" stroke-width="1"/>
+    <text x="72" y="23" text-anchor="middle" fill="#8C3B24" font-family="system-ui, sans-serif" font-size="14" font-weight="700">100% OFFLINE</text>
+
+    <rect x="158" y="0" width="186" height="36" rx="18" fill="#EFE5DA" stroke="#E2D5C8" stroke-width="1"/>
+    <text x="251" y="23" text-anchor="middle" fill="#1F1916" font-family="system-ui, sans-serif" font-size="14" font-weight="600">LETRA SINCRONIZADA</text>
+
+    <rect x="358" y="0" width="152" height="36" rx="18" fill="#EFE5DA" stroke="#E2D5C8" stroke-width="1"/>
+    <text x="434" y="23" text-anchor="middle" fill="#1F1916" font-family="system-ui, sans-serif" font-size="14" font-weight="600">SHA-256 VERIFICADO</text>
+
+    <rect x="524" y="0" width="146" height="36" rx="18" fill="#EFE5DA" stroke="#E2D5C8" stroke-width="1"/>
+    <text x="597" y="23" text-anchor="middle" fill="#5C504A" font-family="system-ui, sans-serif" font-size="14" font-weight="600">ESTÁVEL &amp; BETA</text>
+  </g>
+</svg>

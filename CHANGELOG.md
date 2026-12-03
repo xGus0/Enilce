@@ -27,3 +27,8 @@ Registro padronizado (*Conventional Commits*) das entregas públicas do aplicati
 - `feat(update)`: adiciona tela editorial de atualização com barra ondulada e registro de alterações
 - `feat(update)`: separa automaticamente os canais Estável (apenas finais) e Prévia Beta
 - `feat(update)`: verifica assinatura de pacote e integridade SHA-256 antes da instalação nativa
+
+## [0.3.1-beta.3] — Pacotes multi-arquitetura e seleção inteligente
+- `feat(build)`: gera APKs dedicados para `arm64-v8a`, `armeabi-v7a`, `x86_64`, `x86` e universal (`Enilce.apk`)
+- `feat(update)`: seleciona automaticamente o APK compatível com a arquitetura do aparelho e valida `SHA256SUMS`
+- `docs(readme)`: renova página inicial pública com apresentação visual adaptável a tema claro e escuro
